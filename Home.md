@@ -1,10 +1,10 @@
-# 4 Windows Java Installation
+##4 Windows Java Installation
 
 ***
 
 ##Windows Setup
 
-### check if Java is installed on your device.
+###check if Java is installed on your device.
 
 1.Open command prompt from the Search bar
 > i. Type in the search bar cmd or command prompt.
@@ -17,7 +17,7 @@
 
 2. Checking Java version
 > i. Type **Java --version** 
-### vvThe image below should appear vv
+###vvThe image below should appear vv
 ![Java Commands response](https://i.imgur.com/IbC0RF1.png)
 
 ###If no response is indicated Go to Java's site and install Java and run it on your device.
